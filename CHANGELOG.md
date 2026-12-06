@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 (2026-12-06)
+
+- Security and maintenance updates to the libraries the app is built on: markdown-it 15.0.3 (Markdown
+  parsing), DOMPurify 3.4.17 (cleans HTML in the preview) and cookie 0.18.3 (Rust). No new features.
+
 ## 0.2.1 (2026-10-20)
 
 - Backtickle checks GitHub once a day for a newer version and shows a banner with a link to download it.
